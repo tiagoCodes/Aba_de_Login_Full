@@ -5,8 +5,7 @@
   "main": "index.js",
   "scripts": {
     "dev": "node --watch server.js",
-    
-    "start": "server.js"
+    "start": "node Back-end/server.js"
   },
   "keywords": [],
   "author": "",
